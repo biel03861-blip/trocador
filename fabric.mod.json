@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "trocador",
+  "version": "${version}",
+  "name": "Trocador",
+  "description": "Troca a posição de dois jogadores quando uma bola de neve chamada Trocador acerta alguém.",
+  "authors": ["ChatGPT"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": ["trocador.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "=1.21.11",
+    "java": ">=21"
+  }
+}
